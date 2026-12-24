@@ -1,0 +1,18 @@
+{
+  "name": "ikirere",
+  "version": "1.0.0",
+  "description": "Check real-time weather for any city from your terminal",
+  "type": "module",
+  "bin": {
+    "ikirere": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "keywords": ["weather", "cli"],
+  "license": "MIT"
+}
